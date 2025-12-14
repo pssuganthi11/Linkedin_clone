@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body{
+  background-color: #f3f2ee;
+}
+header{
+  background-color: white !important;
+}
+
+.coverimg{
+    background-image: url(../public/my\ pic.jpg) no-repeat;
+ }
